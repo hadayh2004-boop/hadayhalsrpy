@@ -1,0 +1,2850 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بصمة خير و مسعاك امل</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2c5aa0;
+            --primary-dark: #1e3d6f;
+            --primary-light: #4a7bc7;
+            --secondary-color: #2ecc71;
+            --secondary-dark: #27ae60;
+            --accent-color: #e74c3c;
+            --accent-light: #fd746c;
+            --gold-color: #f1c40f;
+            --gold-dark: #f39c12;
+            --dark-color: #2c3e50;
+            --darker-color: #1a2530;
+            --light-color: #ecf0f1;
+            --gray-color: #95a5a6;
+            --light-gray: #bdc3c7;
+            --border-radius: 20px;
+            --border-radius-small: 12px;
+            --box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            --box-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.15);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --gradient-primary: linear-gradient(135deg, #2c5aa0, #2ecc71);
+            --gradient-gold: linear-gradient(135deg, #f1c40f, #e67e22);
+            --gradient-accent: linear-gradient(135deg, #e74c3c, #fd746c);
+            --gradient-dark: linear-gradient(135deg, #2c3e50, #34495e);
+        }
+
+        body {
+            font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--dark-color);
+            background-color: #f9f9f9;
+            direction: rtl;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'El Messiri', 'Cairo', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* تأثيرات دخول */
+        .fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+
+        .slide-up {
+            animation: slideUp 0.8s ease-out;
+        }
+
+        .slide-in-right {
+            animation: slideInRight 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from { 
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* الأزرار */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-family: inherit;
+            font-size: 18px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            text-align: center;
+            gap: 10px;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 0;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: width 0.4s ease;
+            z-index: -1;
+        }
+
+        .btn:hover::before {
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+            box-shadow: 0 8px 25px rgba(44, 90, 160, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 30px rgba(44, 90, 160, 0.5);
+        }
+
+        .btn-secondary {
+            background: var(--gradient-gold);
+            color: white;
+            box-shadow: 0 8px 25px rgba(241, 196, 15, 0.4);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 30px rgba(241, 196, 15, 0.5);
+        }
+
+        .btn-accent {
+            background: var(--gradient-accent);
+            color: white;
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.4);
+        }
+
+        .btn-accent:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 30px rgba(231, 76, 60, 0.5);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(44, 90, 160, 0.3);
+        }
+
+        .btn-large {
+            padding: 16px 40px;
+            font-size: 20px;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            position: relative;
+            padding-bottom: 25px;
+            font-weight: 800;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 150px;
+            height: 6px;
+            background: var(--gradient-primary);
+            border-radius: 3px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.4rem;
+            color: var(--gray-color);
+            margin-bottom: 3.5rem;
+            max-width: 800px;
+            margin-right: auto;
+            margin-left: auto;
+            line-height: 1.8;
+        }
+
+        /* شريط التنقل */
+        .navbar {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            padding: 15px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .logo i {
+            margin-left: 12px;
+            font-size: 2.2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links li {
+            margin-right: 25px;
+        }
+
+        .nav-links a {
+            font-weight: 600;
+            color: var(--dark-color);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            padding: 10px 18px;
+            border-radius: 30px;
+            position: relative;
+        }
+
+        .nav-links a i {
+            margin-left: 8px;
+            font-size: 1.2rem;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 0;
+            height: 3px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 70%;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .nav-links a.active {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            cursor: pointer;
+        }
+
+        /* قسم البطل */
+        .hero {
+            padding: 150px 0 120px;
+            background: linear-gradient(135deg, #1a2530 0%, #2c3e50 100%);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            color: white;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M37.5 37.5C57.9 17.1 82.1 0 100 0c17.9 0 42.1 17.1 62.5 37.5C182.9 57.9 200 82.1 200 100c0 17.9-17.1 42.1-37.5 62.5C142.1 182.9 117.9 200 100 200c-17.9 0-42.1-17.1-62.5-37.5C17.1 142.1 0 117.9 0 100c0-17.9 17.1-42.1 37.5-62.5z' fill='%232c5aa0' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            background: linear-gradient(135deg, #ffffff, #4a7bc7);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1.8rem;
+            line-height: 1.2;
+            font-weight: 800;
+        }
+
+        .hero-subtitle {
+            font-size: 2rem;
+            color: #ecf0f1;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .hero-description {
+            font-size: 1.4rem;
+            color: #bdc3c7;
+            margin-bottom: 3rem;
+            line-height: 1.9;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 10px;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-stat-label {
+            font-size: 1.3rem;
+            color: #bdc3c7;
+            font-weight: 500;
+        }
+
+        /* نماذج التسجيل والدخول */
+        .form-container {
+            max-width: 500px;
+            margin: 80px auto;
+            background-color: white;
+            padding: 50px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-primary);
+        }
+
+        .form-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--dark-color);
+            font-weight: 800;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--dark-color);
+            font-size: 1.05rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid var(--light-gray);
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 16px;
+            transition: var(--transition);
+            background: #F8F9FF;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 4px rgba(44, 90, 160, 0.1);
+            background: white;
+        }
+
+        .form-footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid #eee;
+        }
+
+        .form-footer a {
+            color: var(--primary-color);
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .form-footer a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+
+        /* لوحة التحكم - المتبرع */
+        .dashboard {
+            padding: 80px 0;
+            background-color: #f9f9f9;
+        }
+
+        .dashboard-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .welcome-message {
+            font-size: 2.2rem;
+            color: var(--dark-color);
+            margin-bottom: 20px;
+        }
+
+        .user-info-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 40px;
+            box-shadow: var(--box-shadow);
+            margin-bottom: 50px;
+        }
+
+        .user-info-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .user-avatar {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 30px;
+            color: white;
+            font-size: 3rem;
+            box-shadow: 0 10px 30px rgba(44, 90, 160, 0.3);
+        }
+
+        .user-details h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--dark-color);
+        }
+
+        .user-details p {
+            color: var(--gray-color);
+            margin-bottom: 5px;
+        }
+
+        .donation-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .action-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 40px;
+            text-align: center;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .action-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--box-shadow-hover);
+        }
+
+        .action-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: white;
+            font-size: 2.5rem;
+        }
+
+        .action-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark-color);
+        }
+
+        .action-card p {
+            color: var(--gray-color);
+            line-height: 1.7;
+        }
+
+        /* لوحة التحكم - الإدارة */
+        .admin-dashboard {
+            padding: 80px 0;
+            background-color: #f9f9f9;
+        }
+
+        .admin-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--box-shadow);
+        }
+
+        .admin-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--dark-color);
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--light-gray);
+        }
+
+        .pending-list {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .pending-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+            transition: var(--transition);
+        }
+
+        .pending-item:hover {
+            background-color: #f8f9fa;
+        }
+
+        .pending-item:last-child {
+            border-bottom: none;
+        }
+
+        .pending-info h4 {
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .pending-info p {
+            color: var(--gray-color);
+            font-size: 0.9rem;
+        }
+
+        .pending-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-sm {
+            padding: 8px 20px;
+            font-size: 14px;
+        }
+
+        /* قسم الشكاوى */
+        .complaints-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+
+        .complaint-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: var(--box-shadow);
+            border-right: 4px solid var(--primary-color);
+        }
+
+        .complaint-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .complaint-status {
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .status-pending {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+
+        .status-in-progress {
+            background-color: #cce5ff;
+            color: #004085;
+        }
+
+        .status-resolved {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        /* كيفية العمل */
+        .how-it-works {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 50px;
+            position: relative;
+        }
+
+        .steps::before {
+            content: '';
+            position: absolute;
+            top: 60px;
+            right: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(to right, var(--light-gray), var(--light-gray));
+            z-index: 1;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 220px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            padding: 0 15px;
+        }
+
+        .step-number {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin: 0 auto 25px;
+            border: 6px solid white;
+            box-shadow: 0 8px 20px rgba(44, 90, 160, 0.3);
+        }
+
+        .step-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--dark-color);
+            font-weight: 700;
+        }
+
+        /* نافذة الإشعارات */
+        .notification-container {
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            z-index: 9999;
+            max-width: 400px;
+        }
+
+        .notification {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: var(--box-shadow);
+            display: flex;
+            align-items: center;
+            animation: slideIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border-right: 5px solid var(--primary-color);
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .notification-icon {
+            margin-left: 20px;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .notification.success {
+            border-right-color: var(--secondary-color);
+        }
+
+        .notification.success .notification-icon {
+            color: var(--secondary-color);
+        }
+
+        .notification.error {
+            border-right-color: var(--accent-color);
+        }
+
+        .notification.error .notification-icon {
+            color: var(--accent-color);
+        }
+
+        .notification-content h4 {
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .notification-content p {
+            font-size: 1rem;
+            color: var(--gray-color);
+        }
+
+        /* تذييل الصفحة */
+        .footer {
+            background: var(--gradient-dark);
+            color: white;
+            padding: 80px 0 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M37.5 37.5C57.9 17.1 82.1 0 100 0c17.9 0 42.1 17.1 62.5 37.5C182.9 57.9 200 82.1 200 100c0 17.9-17.1 42.1-37.5 62.5C142.1 182.9 117.9 200 100 200c-17.9 0-42.1-17.1-62.5-37.5C17.1 142.1 0 117.9 0 100c0-17.9 17.1-42.1 37.5-62.5z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.1;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-col h3 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            color: white;
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+        }
+
+        .footer-col h3 i {
+            margin-left: 12px;
+            font-size: 1.6rem;
+        }
+
+        .footer-col p {
+            margin-bottom: 25px;
+            line-height: 1.8;
+            opacity: 0.9;
+            font-size: 1.05rem;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            opacity: 0.9;
+            transition: var(--transition);
+            font-size: 1.05rem;
+        }
+
+        .footer-col ul li a:hover {
+            opacity: 1;
+            color: var(--secondary-color);
+            padding-right: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            font-size: 1.2rem;
+        }
+
+        .social-links a:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(46, 204, 113, 0.3);
+        }
+
+        .contact-info li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .contact-info li i {
+            margin-left: 12px;
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.95rem;
+            opacity: 0.8;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom p {
+            margin-bottom: 10px;
+        }
+
+        /* الصفحات المخفية */
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        /* تخصيص لوحة التحكم */
+        .dashboard-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--box-shadow);
+        }
+
+        .stat-box h3 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        /* التكيف مع الشاشات الصغيرة */
+        @media (max-width: 1200px) {
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.6rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                left: 0;
+                background-color: white;
+                flex-direction: column;
+                padding: 30px;
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+                border-radius: 0 0 var(--border-radius) var(--border-radius);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li {
+                margin: 15px 0;
+                margin-right: 0;
+                width: 100%;
+            }
+
+            .nav-links a {
+                justify-content: center;
+                padding: 15px;
+            }
+
+            .nav-buttons {
+                flex-direction: column;
+                width: 100%;
+                margin-top: 25px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .steps::before {
+                display: none;
+            }
+
+            .step {
+                margin-bottom: 50px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 120px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.4rem;
+            }
+
+            .hero-description {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .form-container {
+                padding: 30px 20px;
+                margin: 40px auto;
+            }
+
+            .hero-stats {
+                gap: 30px;
+            }
+
+            .hero-stat-number {
+                font-size: 2.5rem;
+            }
+
+            .user-info-card {
+                padding: 30px;
+            }
+
+            .user-info-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .user-avatar {
+                margin: 0 0 20px 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .btn-large {
+                padding: 14px 30px;
+                font-size: 1.6rem;
+            }
+            
+            .hero-stat-number {
+                font-size: 2rem;
+            }
+            
+            .donation-actions {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" onclick="showPage('home')">
+                <i class="fas fa-hand-holding-heart"></i>
+                <span>منصة العطاء</span>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" onclick="showPage('home')" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li id="authButtons">
+                    <a href="#" onclick="showLoginOptions()" class="btn btn-primary"><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</a>
+                    <a href="#" onclick="showPage('register')" class="btn btn-outline"><i class="fas fa-user-plus"></i> إنشاء حساب</a>
+                </li>
+                <li id="donorMenu" style="display: none;">
+                    <a href="#" onclick="showPage('dashboard')" class="btn btn-primary"><i class="fas fa-user-circle"></i> لوحة المتبرع</a>
+                    <a href="#" onclick="logout()" class="btn btn-outline"><i class="fas fa-sign-out-alt"></i> تسجيل الخروج</a>
+                </li>
+                <li id="adminMenu" style="display: none;">
+                    <a href="#" onclick="showPage('admin-dashboard')" class="btn btn-accent"><i class="fas fa-cog"></i> لوحة الإدارة</a>
+                    <a href="#" onclick="logout()" class="btn btn-outline"><i class="fas fa-sign-out-alt"></i> تسجيل الخروج</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- نافذة الإشعارات -->
+    <div class="notification-container" id="notificationContainer"></div>
+
+    <!-- الصفحات -->
+    <div id="pages">
+        <!-- الصفحة الرئيسية -->
+        <div class="page active" id="home">
+            <!-- قسم البطل -->
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-content slide-up">
+                        <h1 class="fade-in">منصة العطاء الإنساني</h1>
+                        <p class="hero-subtitle slide-in-right">يد واحدة لا تصفق، ولكنها ترفع آلاف الأيدي</p>
+                        <p class="hero-description fade-in">
+                            منصة رقمية متكاملة تربط بين المحسنين والمستحقين بشفافية وموثوقية. 
+                            نظام ذكي يعزز الثقة في العمل الخيري وينظم عملية التبرع والتوزيع.
+                        </p>
+                        
+                        <div class="hero-buttons fade-in">
+                            <a href="#" onclick="showPage('register')" class="btn btn-primary btn-large">
+                                <i class="fas fa-hand-holding-usd"></i> ابدأ التبرع الآن
+                            </a>
+                            <a href="#" onclick="showLoginOptions()" class="btn btn-outline btn-large">
+                                <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                            </a>
+                        </div>
+                        
+                        <div class="hero-stats fade-in">
+                            <div class="hero-stat">
+                                <div class="hero-stat-number" id="totalDonors">0</div>
+                                <div class="hero-stat-label">متبرع مسجل</div>
+                            </div>
+                            
+                            <div class="hero-stat">
+                                <div class="hero-stat-number" id="totalDonations">0</div>
+                                <div class="hero-stat-label">تبرع مكتمل</div>
+                            </div>
+                            
+                            <div class="hero-stat">
+                                <div class="hero-stat-number" id="livesChanged">0</div>
+                                <div class="hero-stat-label">حياة تغيرت</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- كيفية العمل -->
+            <section class="how-it-works">
+                <div class="container">
+                    <h2 class="section-title">كيفية عمل المنصة</h2>
+                    <p class="section-subtitle">أربع خطوات بسيطة لإتمام عملية التبرع</p>
+                    
+                    <div class="steps">
+                        <div class="step slide-up">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h3>التسجيل في النظام</h3>
+                                <p>يدخل المستخدم ويسجل اسمه ورقمه ثم ترسل البيانات للإدارة للمراجعة</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step slide-up" style="animation-delay: 0.2s">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h3>موافقة الإدارة</h3>
+                                <p>الإدارة تستلم وتقرر الموافقة على طلب التسجيل أو رفضه</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step slide-up" style="animation-delay: 0.4s">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h3>الدخول والتبرع</h3>
+                                <p>يدخل المستخدم ويختار نوع التبرع ويكتب المبلغ أو الملاحظات</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step slide-up" style="animation-delay: 0.6s">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h3>معالجة التبرع</h3>
+                                <p>الإدارة تستلم التبرع وتقرر الموافقة عليه وإرسال إشعار للمستخدم</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- صفحة إنشاء حساب -->
+        <div class="page" id="register">
+            <div class="form-container">
+                <h2 class="form-title">التسجيل في المنصة</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="fullName">الاسم الكامل</label>
+                        <input type="text" id="fullName" class="form-control" placeholder="أدخل اسمك الكامل" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="أدخل رقم هاتفك" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني (اختياري)</label>
+                        <input type="email" id="email" class="form-control" placeholder="أدخل بريدك الإلكتروني">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="city">المدينة</label>
+                        <select class="form-control" id="city" required>
+                            <option value="">اختر مدينتك</option>
+                            <option value="السدة">السدة</option>
+                            <option value="النادرة">النادرة</option>
+                            <option value="صنعاء">صنعاء</option>
+                            <option value="تعز">تعز</option>
+                            <option value="عدن">عدن</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">
+                            <i class="fas fa-user-plus"></i> إرسال طلب التسجيل
+                        </button>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p>لديك حساب بالفعل؟ <a href="#" onclick="showLoginOptions()">سجل الدخول الآن</a></p>
+                        <p><a href="#" onclick="showPage('home')">العودة إلى الصفحة الرئيسية</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- صفحة تسجيل الدخول (اختيار نوع المستخدم) -->
+        <div class="page" id="login-options">
+            <div class="form-container">
+                <h2 class="form-title">تسجيل الدخول</h2>
+                
+                <div class="form-group" style="text-align: center;">
+                    <h3 style="margin-bottom: 30px; color: var(--dark-color);">اختر نوع الحساب</h3>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr; gap: 20px; margin-bottom: 40px;">
+                        <button onclick="showPage('donor-login')" class="btn btn-primary" style="padding: 20px; font-size: 1.2rem;">
+                            <i class="fas fa-user-circle"></i> دخول المتبرع
+                            <p style="font-size: 0.9rem; margin-top: 10px; opacity: 0.9;">للمتبرعين الذين وافقت الإدارة على حسابهم</p>
+                        </button>
+                        
+                        <button onclick="showPage('admin-login')" class="btn btn-accent" style="padding: 20px; font-size: 1.2rem;">
+                            <i class="fas fa-cog"></i> دخول الإدارة
+                            <p style="font-size: 0.9rem; margin-top: 10px; opacity: 0.9;">لموظفي الإدارة المسؤولين عن المراجعة والموافقة</p>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="form-footer">
+                    <p>ليس لديك حساب؟ <a href="#" onclick="showPage('register')">سجل حساب جديد</a></p>
+                    <p><a href="#" onclick="showPage('home')">العودة إلى الصفحة الرئيسية</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- صفحة تسجيل دخول المتبرع -->
+        <div class="page" id="donor-login">
+            <div class="form-container">
+                <h2 class="form-title">دخول المتبرع</h2>
+                <form id="donorLoginForm">
+                    <div class="form-group">
+                        <label for="donorPhone">رقم الهاتف</label>
+                        <input type="tel" id="donorPhone" class="form-control" placeholder="أدخل رقم هاتفك المسجل" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="donorPassword">كلمة المرور</label>
+                        <input type="password" id="donorPassword" class="form-control" placeholder="أدخل كلمة المرور المرسلة إليك" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">
+                            <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                        </button>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p>ليس لديك حساب متبرع؟ <a href="#" onclick="showPage('register')">سجل حساب جديد</a></p>
+                        <p><a href="#" onclick="showPage('home')">العودة إلى الصفحة الرئيسية</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- صفحة تسجيل دخول الإدارة -->
+        <div class="page" id="admin-login">
+            <div class="form-container">
+                <h2 class="form-title">دخول الإدارة</h2>
+                <form id="adminLoginForm">
+                    <div class="form-group">
+                        <label for="adminUsername">اسم المستخدم</label>
+                        <input type="text" id="adminUsername" class="form-control" placeholder="أدخل اسم المستخدم" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="adminPassword">كلمة المرور</label>
+                        <input type="password" id="adminPassword" class="form-control" placeholder="أدخل كلمة المرور" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-accent btn-large" style="width: 100%;">
+                            <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                        </button>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p><a href="#" onclick="showPage('login-options')">العودة لخيارات الدخول</a></p>
+                        <p><a href="#" onclick="showPage('home')">العودة إلى الصفحة الرئيسية</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- لوحة تحكم المتبرع -->
+        <div class="page" id="dashboard">
+            <div class="dashboard">
+                <div class="container">
+                    <div class="dashboard-header">
+                        <h1 class="welcome-message" id="welcomeMessage">مرحباً بك</h1>
+                        <p class="section-subtitle" id="userPhone"></p>
+                    </div>
+                    
+                    <div class="user-info-card">
+                        <div class="user-info-header">
+                            <div class="user-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="user-details">
+                                <h3 id="dashboardUserName"></h3>
+                                <p id="dashboardUserPhone"></p>
+                                <p id="dashboardUserCity"></p>
+                                <p id="dashboardJoinDate"></p>
+                                <p id="accountStatus" style="color: var(--secondary-color); font-weight: bold;"></p>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-stats">
+                            <div class="stat-box">
+                                <h3 id="userDonationsCount">0</h3>
+                                <p>التبرعات المقدمة</p>
+                            </div>
+                            <div class="stat-box">
+                                <h3 id="userAcceptedDonations">0</h3>
+                                <p>التبرعات المقبولة</p>
+                            </div>
+                            <div class="stat-box">
+                                <h3 id="userPendingDonations">0</h3>
+                                <p>التبرعات المعلقة</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="donation-actions">
+                        <div class="action-card" onclick="showDonationForm()">
+                            <div class="action-icon">
+                                <i class="fas fa-hand-holding-usd"></i>
+                            </div>
+                            <h3>تقديم تبرع جديد</h3>
+                            <p>أضف تبرعك وحدد نوعه وقيمته</p>
+                        </div>
+                        
+                        <div class="action-card" onclick="viewMyDonations()">
+                            <div class="action-icon" style="background: var(--gradient-gold);">
+                                <i class="fas fa-history"></i>
+                            </div>
+                            <h3>عرض تبرعاتي</h3>
+                            <p>شاهد جميع تبرعاتك السابقة وحالاتها</p>
+                        </div>
+                        
+                        <div class="action-card" onclick="showComplaintsSection()">
+                            <div class="action-icon" style="background: var(--gradient-accent);">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3>الشكاوى والاستفسارات</h3>
+                            <p>قدم شكوى أو استفسر عن حالة تبرعك</p>
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 50px;">
+                        <button onclick="showPage('home')" class="btn btn-outline btn-large">
+                            <i class="fas fa-home"></i> العودة للرئيسية
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- صفحة التبرع -->
+        <div class="page" id="donation-page">
+            <div class="form-container">
+                <h2 class="form-title">تقديم تبرع جديد</h2>
+                <form id="donationForm">
+                    <div class="form-group">
+                        <label for="donationType">نوع التبرع</label>
+                        <select id="donationType" class="form-control" required>
+                            <option value="">اختر نوع التبرع</option>
+                            <option value="مال">مال</option>
+                            <option value="ملابس">ملابس</option>
+                            <option value="أكل">أكل</option>
+                            <option value="أخرى">أخرى</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group" id="amountField" style="display: none;">
+                        <label for="donationAmount">المبلغ المالي (ريال يمني)</label>
+                        <input type="number" id="donationAmount" class="form-control" placeholder="أدخل المبلغ المالي">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="donationDescription">ملاحظات حول التبرع</label>
+                        <textarea id="donationDescription" class="form-control" rows="3" placeholder="اكتب أي ملاحظات حول التبرع (اختياري)"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> إرسال التبرع للإدارة
+                        </button>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p style="color: var(--gray-color); font-size: 0.9rem;">
+                            <i class="fas fa-info-circle"></i> سيتم مراجعة تبرعك من قبل الإدارة وسيتم إشعارك عند الموافقة عليه
+                        </p>
+                        <button type="button" class="btn btn-outline" onclick="showPage('dashboard')" style="width: 100%; margin-top: 10px;">
+                            <i class="fas fa-arrow-right"></i> العودة للوحة التحكم
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- قسم الشكاوى -->
+        <div class="page" id="complaints-page">
+            <section class="complaints-section">
+                <div class="container">
+                    <h2 class="section-title">الشكاوى والاستفسارات</h2>
+                    <p class="section-subtitle">يمكنك تقديم شكوى أو استفسار ومتابعة حالة الشكاوى السابقة</p>
+                    
+                    <div class="admin-card">
+                        <h3><i class="fas fa-plus-circle"></i> تقديم شكوى جديدة</h3>
+                        <form id="complaintForm">
+                            <div class="form-group">
+                                <label for="complaintType">نوع الشكوى</label>
+                                <select id="complaintType" class="form-control" required>
+                                    <option value="">اختر نوع الشكوى</option>
+                                    <option value="مشكلة في التبرع">مشكلة في التبرع</option>
+                                    <option value="استفسار عام">استفسار عام</option>
+                                    <option value="اقتراح">اقتراح</option>
+                                    <option value="مشكلة تقنية">مشكلة تقنية</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="complaintSubject">عنوان الشكوى</label>
+                                <input type="text" id="complaintSubject" class="form-control" placeholder="أدخل عنوان الشكوى" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="complaintDetails">تفاصيل الشكوى</label>
+                                <textarea id="complaintDetails" class="form-control" rows="4" placeholder="صف مشكلتك أو استفسارك بالتفصيل" required></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                    <i class="fas fa-paper-plane"></i> إرسال الشكوى
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <div class="admin-card">
+                        <h3><i class="fas fa-history"></i> الشكاوى السابقة</h3>
+                        <div class="pending-list" id="userComplaintsList">
+                            <!-- سيتم ملئ هذه القائمة من قاعدة البيانات -->
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 40px;">
+                        <button onclick="showPage('dashboard')" class="btn btn-outline btn-large">
+                            <i class="fas fa-arrow-right"></i> العودة للوحة التحكم
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- لوحة تحكم الإدارة -->
+        <div class="page" id="admin-dashboard">
+            <div class="admin-dashboard">
+                <div class="container">
+                    <div class="dashboard-header">
+                        <h1 class="welcome-message">لوحة تحكم الإدارة</h1>
+                        <p class="section-subtitle">مراجعة طلبات التسجيل والتبرعات والشكاوى</p>
+                    </div>
+                    
+                    <div class="admin-card">
+                        <h3><i class="fas fa-user-clock"></i> طلبات التسجيل المعلقة</h3>
+                        <div class="pending-list" id="pendingRegistrations">
+                            <!-- سيتم ملئ هذه القائمة من قاعدة البيانات -->
+                        </div>
+                    </div>
+                    
+                    <div class="admin-card">
+                        <h3><i class="fas fa-hand-holding-heart"></i> طلبات التبرع المعلقة</h3>
+                        <div class="pending-list" id="pendingDonations">
+                            <!-- سيتم ملئ هذه القائمة من قاعدة البيانات -->
+                        </div>
+                    </div>
+                    
+                    <div class="admin-card">
+                        <h3><i class="fas fa-comments"></i> الشكاوى الجديدة</h3>
+                        <div class="pending-list" id="pendingComplaints">
+                            <!-- سيتم ملئ هذه القائمة من قاعدة البيانات -->
+                        </div>
+                    </div>
+                    
+                    <div class="admin-card">
+                        <h3><i class="fas fa-chart-bar"></i> إحصائيات المنصة</h3>
+                        <div class="dashboard-stats">
+                            <div class="stat-box">
+                                <h3 id="adminTotalDonors">0</h3>
+                                <p>المتبرعون المسجلون</p>
+                            </div>
+                            <div class="stat-box">
+                                <h3 id="adminTotalDonations">0</h3>
+                                <p>إجمالي التبرعات</p>
+                            </div>
+                            <div class="stat-box">
+                                <h3 id="adminPendingRequests">0</h3>
+                                <p>الطلبات المعلقة</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 40px;">
+                        <button onclick="showPage('home')" class="btn btn-outline btn-large">
+                            <i class="fas fa-home"></i> العودة للرئيسية
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-hand-holding-heart"></i> منصة العطاء</h3>
+                    <p>منصة رقمية متكاملة تربط بين المحسنين والمستحقين بآلية دقيقة وشفافة. نهدف إلى تعزيز الثقة وتنظيم العمل الخيري.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#" onclick="showPage('home')">الرئيسية</a></li>
+                        <li><a href="#" onclick="showPage('register')">إنشاء حساب</a></li>
+                        <li><a href="#" onclick="showLoginOptions()">تسجيل الدخول</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>أنواع التبرعات</h3>
+                    <ul>
+                        <li><a href="#">مال</a></li>
+                        <li><a href="#">ملابس</a></li>
+                        <li><a href="#">أكل</a></li>
+                        <li><a href="#">أخرى</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>اتصل بنا</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> مديريتي السدة والنادرة، اليمن</li>
+                        <li><i class="fas fa-phone"></i> +967 123 456 789</li>
+                        <li><i class="fas fa-envelope"></i> info@donation-platform.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 منصة العطاء الإنساني. جميع الحقوق محفوظة.</p>
+                <p>هذا المشروع قدم من قبل: هدية صالح الصربي، وديان منصور الصناعي، سندس صادق الجلوب</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // قاعدة البيانات المحلية باستخدام localStorage
+        class LocalDatabase {
+            constructor() {
+                this.pendingUsersKey = 'donationPlatformPendingUsers';
+                this.approvedUsersKey = 'donationPlatformApprovedUsers';
+                this.pendingDonationsKey = 'donationPlatformPendingDonations';
+                this.approvedDonationsKey = 'donationPlatformApprovedDonations';
+                this.complaintsKey = 'donationPlatformComplaints';
+                this.adminsKey = 'donationPlatformAdmins';
+                this.currentUserKey = 'donationPlatformCurrentUser';
+                this.userTypeKey = 'donationPlatformUserType';
+                
+                this.initializeData();
+            }
+
+            // تهيئة البيانات الأولية
+            initializeData() {
+                // المستخدمين المعلقة (في انتظار الموافقة)
+                if (!localStorage.getItem(this.pendingUsersKey)) {
+                    localStorage.setItem(this.pendingUsersKey, JSON.stringify([]));
+                }
+
+                // المستخدمين المعتمدة (وافقت الإدارة)
+                if (!localStorage.getItem(this.approvedUsersKey)) {
+                    const defaultUsers = [
+                        {
+                            id: 1,
+                            fullName: "محمد أحمد",
+                            phone: "123456789",
+                            email: "mohamed@example.com",
+                            city: "السدة",
+                            registrationDate: "2023-10-15",
+                            password: "123456", // يتم توليدها تلقائياً عند الموافقة
+                            donationsCount: 3,
+                            acceptedDonations: 2,
+                            status: "مفعل"
+                        }
+                    ];
+                    localStorage.setItem(this.approvedUsersKey, JSON.stringify(defaultUsers));
+                }
+
+                // التبرعات المعلقة
+                if (!localStorage.getItem(this.pendingDonationsKey)) {
+                    localStorage.setItem(this.pendingDonationsKey, JSON.stringify([]));
+                }
+
+                // التبرعات المقبولة
+                if (!localStorage.getItem(this.approvedDonationsKey)) {
+                    const defaultDonations = [
+                        {
+                            id: 1,
+                            donorId: 1,
+                            donorName: "محمد أحمد",
+                            donorPhone: "123456789",
+                            type: "مال",
+                            amount: "500",
+                            description: "تبرع نقدي لمساعدة الأسر المحتاجة",
+                            status: "مقبول",
+                            date: "2023-11-10",
+                            city: "السدة",
+                            adminNotes: "تمت الموافقة والتوزيع"
+                        }
+                    ];
+                    localStorage.setItem(this.approvedDonationsKey, JSON.stringify(defaultDonations));
+                }
+
+                // الشكاوى
+                if (!localStorage.getItem(this.complaintsKey)) {
+                    localStorage.setItem(this.complaintsKey, JSON.stringify([]));
+                }
+
+                // الإدارة
+                if (!localStorage.getItem(this.adminsKey)) {
+                    const defaultAdmins = [
+                        {
+                            id: 1,
+                            username: "admin",
+                            password: "admin123",
+                            name: "مدير النظام",
+                            role: "مدير"
+                        }
+                    ];
+                    localStorage.setItem(this.adminsKey, JSON.stringify(defaultAdmins));
+                }
+            }
+
+            // =========== المستخدمين ===========
+            
+            // إضافة مستخدم معلق
+            addPendingUser(user) {
+                const users = this.getPendingUsers();
+                const newUser = {
+                    id: Date.now(),
+                    ...user,
+                    registrationDate: new Date().toISOString().split('T')[0],
+                    status: "قيد المراجعة"
+                };
+                users.push(newUser);
+                localStorage.setItem(this.pendingUsersKey, JSON.stringify(users));
+                return newUser;
+            }
+
+            // الحصول على المستخدمين المعلقة
+            getPendingUsers() {
+                return JSON.parse(localStorage.getItem(this.pendingUsersKey)) || [];
+            }
+
+            // الحصول على المستخدمين المعتمدة
+            getApprovedUsers() {
+                return JSON.parse(localStorage.getItem(this.approvedUsersKey)) || [];
+            }
+
+            // البحث عن مستخدم معتمد برقم الهاتف
+            getApprovedUserByPhone(phone) {
+                const users = this.getApprovedUsers();
+                return users.find(user => user.phone === phone);
+            }
+
+            // الموافقة على مستخدم معلق
+            approveUser(pendingUserId) {
+                const pendingUsers = this.getPendingUsers();
+                const approvedUsers = this.getApprovedUsers();
+                
+                const userIndex = pendingUsers.findIndex(user => user.id === pendingUserId);
+                if (userIndex === -1) return null;
+                
+                const user = pendingUsers[userIndex];
+                
+                // توليد كلمة مرور عشوائية
+                const password = Math.random().toString(36).slice(-8);
+                
+                const approvedUser = {
+                    ...user,
+                    password: password,
+                    status: "مفعل",
+                    donationsCount: 0,
+                    acceptedDonations: 0
+                };
+                
+                // إضافة للمستخدمين المعتمدين
+                approvedUsers.push(approvedUser);
+                
+                // حذف من المستخدمين المعلقة
+                pendingUsers.splice(userIndex, 1);
+                
+                localStorage.setItem(this.approvedUsersKey, JSON.stringify(approvedUsers));
+                localStorage.setItem(this.pendingUsersKey, JSON.stringify(pendingUsers));
+                
+                return { user: approvedUser, password };
+            }
+
+            // رفض مستخدم معلق
+            rejectUser(pendingUserId, reason) {
+                const pendingUsers = this.getPendingUsers();
+                const userIndex = pendingUsers.findIndex(user => user.id === pendingUserId);
+                
+                if (userIndex !== -1) {
+                    pendingUsers.splice(userIndex, 1);
+                    localStorage.setItem(this.pendingUsersKey, JSON.stringify(pendingUsers));
+                    return true;
+                }
+                return false;
+            }
+
+            // تحديث إحصائيات المستخدم
+            updateUserStats(userId) {
+                const users = this.getApprovedUsers();
+                const userIndex = users.findIndex(user => user.id === userId);
+                
+                if (userIndex !== -1) {
+                    const userDonations = this.getUserDonations(userId);
+                    const acceptedDonations = userDonations.filter(d => d.status === "مقبول");
+                    
+                    users[userIndex].donationsCount = userDonations.length;
+                    users[userIndex].acceptedDonations = acceptedDonations.length;
+                    
+                    localStorage.setItem(this.approvedUsersKey, JSON.stringify(users));
+                    return users[userIndex];
+                }
+                return null;
+            }
+
+            // =========== التبرعات ===========
+            
+            // إضافة تبرع معلق
+            addPendingDonation(donation) {
+                const donations = this.getPendingDonations();
+                const newDonation = {
+                    id: Date.now(),
+                    ...donation,
+                    date: new Date().toISOString().split('T')[0],
+                    status: "قيد الانتظار"
+                };
+                donations.push(newDonation);
+                localStorage.setItem(this.pendingDonationsKey, JSON.stringify(donations));
+                return newDonation;
+            }
+
+            // الحصول على التبرعات المعلقة
+            getPendingDonations() {
+                return JSON.parse(localStorage.getItem(this.pendingDonationsKey)) || [];
+            }
+
+            // الحصول على التبرعات المقبولة
+            getApprovedDonations() {
+                return JSON.parse(localStorage.getItem(this.approvedDonationsKey)) || [];
+            }
+
+            // الحصول على تبرعات مستخدم معين
+            getUserDonations(userId) {
+                const pending = this.getPendingDonations();
+                const approved = this.getApprovedDonations();
+                
+                const allDonations = [...pending, ...approved];
+                return allDonations.filter(donation => donation.donorId === userId);
+            }
+
+            // الموافقة على تبرع معلق
+            approveDonation(donationId, adminNotes = "") {
+                const pendingDonations = this.getPendingDonations();
+                const approvedDonations = this.getApprovedDonations();
+                
+                const donationIndex = pendingDonations.findIndex(d => d.id === donationId);
+                if (donationIndex === -1) return null;
+                
+                const donation = pendingDonations[donationIndex];
+                donation.status = "مقبول";
+                donation.adminNotes = adminNotes;
+                donation.approvalDate = new Date().toISOString().split('T')[0];
+                
+                // إضافة للتبرعات المقبولة
+                approvedDonations.push(donation);
+                
+                // حذف من التبرعات المعلقة
+                pendingDonations.splice(donationIndex, 1);
+                
+                localStorage.setItem(this.approvedDonationsKey, JSON.stringify(approvedDonations));
+                localStorage.setItem(this.pendingDonationsKey, JSON.stringify(pendingDonations));
+                
+                // تحديث إحصائيات المستخدم
+                this.updateUserStats(donation.donorId);
+                
+                return donation;
+            }
+
+            // رفض تبرع معلق
+            rejectDonation(donationId, reason) {
+                const pendingDonations = this.getPendingDonations();
+                const donationIndex = pendingDonations.findIndex(d => d.id === donationId);
+                
+                if (donationIndex !== -1) {
+                    pendingDonations.splice(donationIndex, 1);
+                    localStorage.setItem(this.pendingDonationsKey, JSON.stringify(pendingDonations));
+                    return true;
+                }
+                return false;
+            }
+
+            // =========== الشكاوى ===========
+            
+            // إضافة شكوى
+            addComplaint(complaint) {
+                const complaints = this.getComplaints();
+                const newComplaint = {
+                    id: Date.now(),
+                    ...complaint,
+                    date: new Date().toISOString().split('T')[0],
+                    status: "قيد المراجعة"
+                };
+                complaints.push(newComplaint);
+                localStorage.setItem(this.complaintsKey, JSON.stringify(complaints));
+                return newComplaint;
+            }
+
+            // الحصول على جميع الشكاوى
+            getComplaints() {
+                return JSON.parse(localStorage.getItem(this.complaintsKey)) || [];
+            }
+
+            // الحصول على شكاوى مستخدم معين
+            getUserComplaints(userId) {
+                const complaints = this.getComplaints();
+                return complaints.filter(complaint => complaint.userId === userId);
+            }
+
+            // تحديث حالة الشكوى
+            updateComplaintStatus(complaintId, status, adminResponse = "") {
+                const complaints = this.getComplaints();
+                const complaintIndex = complaints.findIndex(c => c.id === complaintId);
+                
+                if (complaintIndex !== -1) {
+                    complaints[complaintIndex].status = status;
+                    if (adminResponse) {
+                        complaints[complaintIndex].adminResponse = adminResponse;
+                        complaints[complaintIndex].responseDate = new Date().toISOString().split('T')[0];
+                    }
+                    localStorage.setItem(this.complaintsKey, JSON.stringify(complaints));
+                    return complaints[complaintIndex];
+                }
+                return null;
+            }
+
+            // =========== الإدارة ===========
+            
+            // التحقق من بيانات دخول الإدارة
+            verifyAdmin(username, password) {
+                const admins = JSON.parse(localStorage.getItem(this.adminsKey)) || [];
+                return admins.find(admin => admin.username === username && admin.password === password);
+            }
+
+            // =========== المستخدم الحالي ===========
+            
+            // حفظ المستخدم الحالي
+            setCurrentUser(user, userType) {
+                if (user) {
+                    localStorage.setItem(this.currentUserKey, JSON.stringify(user));
+                    localStorage.setItem(this.userTypeKey, userType);
+                } else {
+                    localStorage.removeItem(this.currentUserKey);
+                    localStorage.removeItem(this.userTypeKey);
+                }
+            }
+
+            // الحصول على المستخدم الحالي
+            getCurrentUser() {
+                const userJson = localStorage.getItem(this.currentUserKey);
+                return userJson ? JSON.parse(userJson) : null;
+            }
+
+            // الحصول على نوع المستخدم الحالي
+            getCurrentUserType() {
+                return localStorage.getItem(this.userTypeKey) || null;
+            }
+
+            // =========== إحصائيات المنصة ===========
+            
+            getPlatformStats() {
+                const approvedUsers = this.getApprovedUsers();
+                const approvedDonations = this.getApprovedDonations();
+                const pendingUsers = this.getPendingUsers();
+                const pendingDonations = this.getPendingDonations();
+                
+                return {
+                    totalDonors: approvedUsers.length,
+                    totalDonations: approvedDonations.length,
+                    pendingRegistrations: pendingUsers.length,
+                    pendingDonations: pendingDonations.length,
+                    totalImpact: approvedDonations.length * 5 // تقدير تأثير كل تبرع
+                };
+            }
+        }
+
+        // تهيئة التطبيق
+        const db = new LocalDatabase();
+        let currentUser = db.getCurrentUser();
+        let currentUserType = db.getCurrentUserType();
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // إعداد القائمة المنسدلة
+            setupMenuToggle();
+            
+            // إعداد النماذج
+            setupForms();
+            
+            // تحديث إحصائيات المنصة
+            updatePlatformStats();
+            
+            // التحقق من حالة تسجيل الدخول
+            checkLoginStatus();
+            
+            // إعداد تأثيرات التمرير
+            setupScrollEffects();
+            
+            // إعداد تغيير الحقول حسب نوع التبرع
+            setupDonationTypeChange();
+        });
+
+        // إعداد القائمة المنسدلة
+        function setupMenuToggle() {
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.getElementById('navLinks');
+            
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    navLinks.classList.toggle('active');
+                    menuToggle.innerHTML = navLinks.classList.contains('active') 
+                        ? '<i class="fas fa-times"></i>' 
+                        : '<i class="fas fa-bars"></i>';
+                });
+            }
+            
+            // إغلاق القائمة عند النقر على رابط
+            const navItems = document.querySelectorAll('.nav-links a');
+            navItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    navLinks.classList.remove('active');
+                    if (menuToggle) {
+                        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                    }
+                });
+            });
+            
+            // تغيير شريط التنقل عند التمرير
+            window.addEventListener('scroll', function() {
+                const navbar = document.getElementById('navbar');
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+        }
+
+        // إعداد النماذج
+        function setupForms() {
+            // نموذج التسجيل
+            const registerForm = document.getElementById('registerForm');
+            if (registerForm) {
+                registerForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const fullName = document.getElementById('fullName').value;
+                    const phone = document.getElementById('phone').value;
+                    const email = document.getElementById('email').value;
+                    const city = document.getElementById('city').value;
+                    
+                    // التحقق من عدم وجود مستخدم بنفس الرقم
+                    const existingUser = db.getApprovedUserByPhone(phone);
+                    if (existingUser) {
+                        showNotification('هذا الرقم مسجل بالفعل', 'خطأ');
+                        return;
+                    }
+                    
+                    // إضافة مستخدم معلق
+                    const newUser = db.addPendingUser({
+                        fullName,
+                        phone,
+                        email,
+                        city
+                    });
+                    
+                    showNotification('تم إرسال طلب التسجيل للإدارة بنجاح', 'نجاح', 'سيتم مراجعة طلبك وإشعارك عند الموافقة');
+                    
+                    // إعادة تعيين النموذج
+                    registerForm.reset();
+                    
+                    // العودة للصفحة الرئيسية بعد 3 ثوانٍ
+                    setTimeout(() => {
+                        showPage('home');
+                    }, 3000);
+                });
+            }
+            
+            // نموذج دخول المتبرع
+            const donorLoginForm = document.getElementById('donorLoginForm');
+            if (donorLoginForm) {
+                donorLoginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const phone = document.getElementById('donorPhone').value;
+                    const password = document.getElementById('donorPassword').value;
+                    
+                    const user = db.getApprovedUserByPhone(phone);
+                    
+                    if (user && user.password === password) {
+                        // تسجيل دخول ناجح
+                        currentUser = user;
+                        currentUserType = 'donor';
+                        db.setCurrentUser(user, 'donor');
+                        
+                        showNotification('تم تسجيل الدخول بنجاح', 'نجاح');
+                        
+                        setTimeout(() => {
+                            showPage('dashboard');
+                            checkLoginStatus();
+                            updateDashboardData();
+                        }, 1000);
+                    } else {
+                        showNotification('بيانات الدخول غير صحيحة أو الحساب غير مفعل', 'خطأ');
+                    }
+                });
+            }
+            
+            // نموذج دخول الإدارة
+            const adminLoginForm = document.getElementById('adminLoginForm');
+            if (adminLoginForm) {
+                adminLoginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const username = document.getElementById('adminUsername').value;
+                    const password = document.getElementById('adminPassword').value;
+                    
+                    const admin = db.verifyAdmin(username, password);
+                    
+                    if (admin) {
+                        // تسجيل دخول ناجح
+                        currentUser = admin;
+                        currentUserType = 'admin';
+                        db.setCurrentUser(admin, 'admin');
+                        
+                        showNotification('تم تسجيل الدخول كإدارة بنجاح', 'نجاح');
+                        
+                        setTimeout(() => {
+                            showPage('admin-dashboard');
+                            checkLoginStatus();
+                            loadAdminData();
+                        }, 1000);
+                    } else {
+                        showNotification('بيانات الدخول غير صحيحة', 'خطأ');
+                    }
+                });
+            }
+            
+            // نموذج التبرع
+            const donationForm = document.getElementById('donationForm');
+            if (donationForm) {
+                donationForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    if (!currentUser || currentUserType !== 'donor') {
+                        showNotification('يجب تسجيل الدخول كمتبرع أولاً', 'خطأ');
+                        showLoginOptions();
+                        return;
+                    }
+                    
+                    const donationType = document.getElementById('donationType').value;
+                    const donationDescription = document.getElementById('donationDescription').value;
+                    let donationAmount = "";
+                    
+                    if (donationType === "مال") {
+                        donationAmount = document.getElementById('donationAmount').value;
+                        if (!donationAmount || donationAmount <= 0) {
+                            showNotification('يرجى إدخال مبلغ صحيح', 'خطأ');
+                            return;
+                        }
+                    }
+                    
+                    const newDonation = db.addPendingDonation({
+                        donorId: currentUser.id,
+                        donorName: currentUser.fullName,
+                        donorPhone: currentUser.phone,
+                        type: donationType,
+                        amount: donationAmount,
+                        description: donationDescription,
+                        city: currentUser.city
+                    });
+                    
+                    showNotification('تم إرسال تبرعك للإدارة بنجاح', 'نجاح', 'سيتم مراجعة تبرعك وإشعارك عند الموافقة');
+                    
+                    // إعادة تعيين النموذج
+                    donationForm.reset();
+                    
+                    // تحديث البيانات في لوحة التحكم
+                    updateDashboardData();
+                    
+                    // العودة إلى لوحة التحكم بعد 2 ثانية
+                    setTimeout(() => {
+                        showPage('dashboard');
+                    }, 2000);
+                });
+            }
+            
+            // نموذج الشكوى
+            const complaintForm = document.getElementById('complaintForm');
+            if (complaintForm) {
+                complaintForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    if (!currentUser || currentUserType !== 'donor') {
+                        showNotification('يجب تسجيل الدخول كمتبرع أولاً', 'خطأ');
+                        showLoginOptions();
+                        return;
+                    }
+                    
+                    const complaintType = document.getElementById('complaintType').value;
+                    const complaintSubject = document.getElementById('complaintSubject').value;
+                    const complaintDetails = document.getElementById('complaintDetails').value;
+                    
+                    const newComplaint = db.addComplaint({
+                        userId: currentUser.id,
+                        userName: currentUser.fullName,
+                        userPhone: currentUser.phone,
+                        type: complaintType,
+                        subject: complaintSubject,
+                        details: complaintDetails
+                    });
+                    
+                    showNotification('تم إرسال شكواك بنجاح', 'نجاح', 'سيتم الرد عليك في أقرب وقت');
+                    
+                    // إعادة تعيين النموذج
+                    complaintForm.reset();
+                    
+                    // تحديث قائمة الشكاوى
+                    loadUserComplaints();
+                });
+            }
+        }
+
+        // إعداد تغيير الحقول حسب نوع التبرع
+        function setupDonationTypeChange() {
+            const donationType = document.getElementById('donationType');
+            const amountField = document.getElementById('amountField');
+            
+            if (donationType && amountField) {
+                donationType.addEventListener('change', function() {
+                    if (this.value === "مال") {
+                        amountField.style.display = 'block';
+                    } else {
+                        amountField.style.display = 'none';
+                    }
+                });
+            }
+        }
+
+        // عرض خيارات تسجيل الدخول
+        function showLoginOptions() {
+            showPage('login-options');
+        }
+
+        // التحقق من حالة تسجيل الدخول
+        function checkLoginStatus() {
+            const authButtons = document.getElementById('authButtons');
+            const donorMenu = document.getElementById('donorMenu');
+            const adminMenu = document.getElementById('adminMenu');
+            
+            // إخفاء جميع القوائم أولاً
+            if (authButtons) authButtons.style.display = 'none';
+            if (donorMenu) donorMenu.style.display = 'none';
+            if (adminMenu) adminMenu.style.display = 'none';
+            
+            if (currentUser) {
+                // المستخدم مسجل دخول
+                if (currentUserType === 'donor') {
+                    if (donorMenu) donorMenu.style.display = 'flex';
+                } else if (currentUserType === 'admin') {
+                    if (adminMenu) adminMenu.style.display = 'flex';
+                }
+            } else {
+                // المستخدم غير مسجل دخول
+                if (authButtons) authButtons.style.display = 'flex';
+            }
+        }
+
+        // تسجيل الخروج
+        function logout() {
+            currentUser = null;
+            currentUserType = null;
+            db.setCurrentUser(null, null);
+            
+            showNotification('تم تسجيل الخروج بنجاح', 'نجاح');
+            
+            // إعادة توجيه إلى الصفحة الرئيسية
+            setTimeout(() => {
+                showPage('home');
+                checkLoginStatus();
+                location.reload();
+            }, 1000);
+        }
+
+        // عرض صفحة معينة
+        function showPage(pageId) {
+            // إخفاء جميع الصفحات
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // إظهار الصفحة المطلوبة
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.add('active');
+            }
+            
+            // إذا كانت الصفحة هي لوحة التحكم، تحديث البيانات
+            if (pageId === 'dashboard') {
+                updateDashboardData();
+            }
+            
+            // إذا كانت الصفحة هي لوحة الإدارة، تحديث البيانات
+            if (pageId === 'admin-dashboard') {
+                loadAdminData();
+            }
+            
+            // إذا كانت الصفحة هي قسم الشكاوى، تحديث البيانات
+            if (pageId === 'complaints-page') {
+                loadUserComplaints();
+            }
+            
+            // إغلاق القائمة المنسدلة على الجوال
+            const navLinksContainer = document.getElementById('navLinks');
+            if (navLinksContainer) {
+                navLinksContainer.classList.remove('active');
+            }
+            
+            // التمرير إلى أعلى الصفحة
+            window.scrollTo(0, 0);
+        }
+
+        // تحديث إحصائيات المنصة
+        function updatePlatformStats() {
+            const stats = db.getPlatformStats();
+            
+            const totalDonorsElement = document.getElementById('totalDonors');
+            const totalDonationsElement = document.getElementById('totalDonations');
+            const livesChangedElement = document.getElementById('livesChanged');
+            
+            if (totalDonorsElement) totalDonorsElement.textContent = stats.totalDonors.toLocaleString();
+            if (totalDonationsElement) totalDonationsElement.textContent = stats.totalDonations.toLocaleString();
+            if (livesChangedElement) livesChangedElement.textContent = stats.totalImpact.toLocaleString();
+        }
+
+        // تحديث بيانات لوحة التحكم
+        function updateDashboardData() {
+            if (!currentUser || currentUserType !== 'donor') return;
+            
+            // تحديث معلومات المستخدم
+            document.getElementById('welcomeMessage').textContent = `مرحباً بك ${currentUser.fullName}`;
+            document.getElementById('userPhone').textContent = `رقم الهاتف: ${currentUser.phone}`;
+            document.getElementById('dashboardUserName').textContent = currentUser.fullName;
+            document.getElementById('dashboardUserPhone').textContent = `الهاتف: ${currentUser.phone}`;
+            document.getElementById('dashboardUserCity').textContent = `المدينة: ${currentUser.city}`;
+            document.getElementById('dashboardJoinDate').textContent = `تاريخ التسجيل: ${currentUser.registrationDate}`;
+            document.getElementById('accountStatus').textContent = `حالة الحساب: ${currentUser.status}`;
+            
+            // تحديث إحصائيات المستخدم
+            const userDonations = db.getUserDonations(currentUser.id);
+            const pendingDonations = userDonations.filter(d => d.status === "قيد الانتظار");
+            const acceptedDonations = userDonations.filter(d => d.status === "مقبول");
+            
+            document.getElementById('userDonationsCount').textContent = userDonations.length;
+            document.getElementById('userAcceptedDonations').textContent = acceptedDonations.length;
+            document.getElementById('userPendingDonations').textContent = pendingDonations.length;
+        }
+
+        // تحميل بيانات لوحة الإدارة
+        function loadAdminData() {
+            if (!currentUser || currentUserType !== 'admin') return;
+            
+            const stats = db.getPlatformStats();
+            const pendingUsers = db.getPendingUsers();
+            const pendingDonations = db.getPendingDonations();
+            const complaints = db.getComplaints();
+            const newComplaints = complaints.filter(c => c.status === "قيد المراجعة");
+            
+            // تحديث الإحصائيات
+            document.getElementById('adminTotalDonors').textContent = stats.totalDonors;
+            document.getElementById('adminTotalDonations').textContent = stats.totalDonations;
+            document.getElementById('adminPendingRequests').textContent = stats.pendingRegistrations + stats.pendingDonations;
+            
+            // تحديث قائمة طلبات التسجيل المعلقة
+            const pendingRegistrationsElement = document.getElementById('pendingRegistrations');
+            if (pendingRegistrationsElement) {
+                pendingRegistrationsElement.innerHTML = '';
+                
+                if (pendingUsers.length === 0) {
+                    pendingRegistrationsElement.innerHTML = '<p style="text-align: center; padding: 20px; color: var(--gray-color);">لا توجد طلبات تسجيل معلقة</p>';
+                } else {
+                    pendingUsers.forEach(user => {
+                        const item = document.createElement('div');
+                        item.className = 'pending-item';
+                        item.innerHTML = `
+                            <div class="pending-info">
+                                <h4>${user.fullName}</h4>
+                                <p>الهاتف: ${user.phone} | المدينة: ${user.city}</p>
+                                <p style="font-size: 0.8rem; color: var(--gray-color);">تاريخ الطلب: ${user.registrationDate}</p>
+                            </div>
+                            <div class="pending-actions">
+                                <button class="btn btn-primary btn-sm" onclick="approveRegistration(${user.id})">موافقة</button>
+                                <button class="btn btn-outline btn-sm" onclick="rejectRegistration(${user.id})">رفض</button>
+                            </div>
+                        `;
+                        pendingRegistrationsElement.appendChild(item);
+                    });
+                }
+            }
+            
+            // تحديث قائمة طلبات التبرع المعلقة
+            const pendingDonationsElement = document.getElementById('pendingDonations');
+            if (pendingDonationsElement) {
+                pendingDonationsElement.innerHTML = '';
+                
+                if (pendingDonations.length === 0) {
+                    pendingDonationsElement.innerHTML = '<p style="text-align: center; padding: 20px; color: var(--gray-color);">لا توجد طلبات تبرع معلقة</p>';
+                } else {
+                    pendingDonations.forEach(donation => {
+                        const amountText = donation.type === "مال" ? `المبلغ: ${donation.amount} ريال` : '';
+                        const item = document.createElement('div');
+                        item.className = 'pending-item';
+                        item.innerHTML = `
+                            <div class="pending-info">
+                                <h4>تبرع ${donation.type} من ${donation.donorName}</h4>
+                                <p>${amountText} | المدينة: ${donation.city}</p>
+                                <p style="font-size: 0.8rem; color: var(--gray-color);">${donation.description || 'لا توجد ملاحظات'}</p>
+                                <p style="font-size: 0.8rem; color: var(--gray-color);">تاريخ الطلب: ${donation.date}</p>
+                            </div>
+                            <div class="pending-actions">
+                                <button class="btn btn-primary btn-sm" onclick="approveDonation(${donation.id})">موافقة</button>
+                                <button class="btn btn-outline btn-sm" onclick="rejectDonation(${donation.id})">رفض</button>
+                            </div>
+                        `;
+                        pendingDonationsElement.appendChild(item);
+                    });
+                }
+            }
+            
+            // تحديث قائمة الشكاوى الجديدة
+            const pendingComplaintsElement = document.getElementById('pendingComplaints');
+            if (pendingComplaintsElement) {
+                pendingComplaintsElement.innerHTML = '';
+                
+                if (newComplaints.length === 0) {
+                    pendingComplaintsElement.innerHTML = '<p style="text-align: center; padding: 20px; color: var(--gray-color);">لا توجد شكاوى جديدة</p>';
+                } else {
+                    newComplaints.forEach(complaint => {
+                        const item = document.createElement('div');
+                        item.className = 'pending-item';
+                        item.innerHTML = `
+                            <div class="pending-info">
+                                <h4>${complaint.subject}</h4>
+                                <p>من: ${complaint.userName} (${complaint.userPhone})</p>
+                                <p style="font-size: 0.8rem; color: var(--gray-color);">${complaint.details.substring(0, 100)}...</p>
+                                <p style="font-size: 0.8rem; color: var(--gray-color);">تاريخ الشكوى: ${complaint.date}</p>
+                            </div>
+                            <div class="pending-actions">
+                                <button class="btn btn-primary btn-sm" onclick="viewComplaintDetails(${complaint.id})">عرض</button>
+                                <button class="btn btn-secondary btn-sm" onclick="resolveComplaint(${complaint.id})">تم الحل</button>
+                            </div>
+                        `;
+                        pendingComplaintsElement.appendChild(item);
+                    });
+                }
+            }
+        }
+
+        // تحميل شكاوى المستخدم
+        function loadUserComplaints() {
+            if (!currentUser || currentUserType !== 'donor') return;
+            
+            const userComplaints = db.getUserComplaints(currentUser.id);
+            const complaintsList = document.getElementById('userComplaintsList');
+            
+            if (!complaintsList) return;
+            
+            complaintsList.innerHTML = '';
+            
+            if (userComplaints.length === 0) {
+                complaintsList.innerHTML = '<p style="text-align: center; padding: 20px; color: var(--gray-color);">لا توجد شكاوى سابقة</p>';
+            } else {
+                userComplaints.forEach(complaint => {
+                    let statusClass = 'status-pending';
+                    if (complaint.status === "تم الحل") statusClass = 'status-resolved';
+                    else if (complaint.status === "قيد المعالجة") statusClass = 'status-in-progress';
+                    
+                    const item = document.createElement('div');
+                    item.className = 'pending-item';
+                    item.innerHTML = `
+                        <div class="pending-info">
+                            <div class="complaint-header">
+                                <h4>${complaint.subject}</h4>
+                                <span class="complaint-status ${statusClass}">${complaint.status}</span>
+                            </div>
+                            <p style="color: var(--gray-color); margin: 10px 0;">${complaint.details}</p>
+                            <p style="font-size: 0.8rem; color: var(--gray-color);">نوع الشكوى: ${complaint.type} | التاريخ: ${complaint.date}</p>
+                            ${complaint.adminResponse ? `
+                                <div style="background: #f8f9fa; padding: 10px; border-radius: 5px; margin-top: 10px;">
+                                    <strong>رد الإدارة:</strong>
+                                    <p style="margin: 5px 0 0 0;">${complaint.adminResponse}</p>
+                                    ${complaint.responseDate ? `<p style="font-size: 0.8rem; color: var(--gray-color); margin-top: 5px;">تاريخ الرد: ${complaint.responseDate}</p>` : ''}
+                                </div>
+                            ` : ''}
+                        </div>
+                    `;
+                    complaintsList.appendChild(item);
+                });
+            }
+        }
+
+        // عرض نموذج التبرع
+        function showDonationForm() {
+            showPage('donation-page');
+        }
+
+        // عرض قسم الشكاوى
+        function showComplaintsSection() {
+            showPage('complaints-page');
+        }
+
+        // عرض تبرعاتي
+        function viewMyDonations() {
+            if (!currentUser || currentUserType !== 'donor') {
+                showNotification('يجب تسجيل الدخول كمتبرع أولاً', 'خطأ');
+                showLoginOptions();
+                return;
+            }
+            
+            const userDonations = db.getUserDonations(currentUser.id);
+            
+            let donationsList = '';
+            userDonations.forEach(donation => {
+                const statusColor = donation.status === "مقبول" ? "#28a745" : donation.status === "قيد الانتظار" ? "#ffc107" : "#dc3545";
+                const statusText = donation.status === "مقبول" ? "مقبول" : donation.status === "قيد الانتظار" ? "قيد الانتظار" : "مرفوض";
+                
+                donationsList += `
+                    <div style="background: white; padding: 20px; border-radius: var(--border-radius-small); margin-bottom: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <h4 style="margin: 0;">تبرع ${donation.type}</h4>
+                            <span style="background: ${statusColor}20; color: ${statusColor}; padding: 5px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: bold;">
+                                ${statusText}
+                            </span>
+                        </div>
+                        ${donation.amount ? `<p style="margin: 0 0 10px 0; color: var(--primary-color); font-weight: bold;">المبلغ: ${donation.amount} ريال</p>` : ''}
+                        <p style="margin: 0 0 10px 0; color: var(--gray-color);">${donation.description || 'لا توجد ملاحظات'}</p>
+                        <div style="display: flex; justify-content: space-between; color: var(--gray-color); font-size: 0.9rem;">
+                            <span><i class="fas fa-calendar"></i> ${donation.date}</span>
+                            <span><i class="fas fa-map-marker-alt"></i> ${donation.city}</span>
+                        </div>
+                        ${donation.adminNotes ? `<p style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #eee; color: var(--gray-color); font-size: 0.9rem;"><strong>ملاحظات الإدارة:</strong> ${donation.adminNotes}</p>` : ''}
+                    </div>
+                `;
+            });
+            
+            if (userDonations.length === 0) {
+                donationsList = '<p style="text-align: center; padding: 40px; color: var(--gray-color);">لم تقم بأي تبرعات بعد</p>';
+            }
+            
+            // إنشاء نافذة عرض
+            const modal = document.createElement('div');
+            modal.style.cssText = `
+                position: fixed;
+                top: 0;
+                right: 0;
+                bottom: 0;
+                left: 0;
+                background: rgba(0,0,0,0.5);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                z-index: 10000;
+                padding: 20px;
+            `;
+            
+            const modalContent = document.createElement('div');
+            modalContent.style.cssText = `
+                background: white;
+                border-radius: var(--border-radius);
+                padding: 30px;
+                max-width: 600px;
+                width: 100%;
+                max-height: 80vh;
+                overflow-y: auto;
+                box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            `;
+            
+            modalContent.innerHTML = `
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <h2 style="margin: 0; color: var(--dark-color);">تبرعاتي السابقة</h2>
+                    <button onclick="this.parentElement.parentElement.parentElement.remove()" style="background: none; border: none; font-size: 1.5rem; color: var(--gray-color); cursor: pointer;">×</button>
+                </div>
+                <div>
+                    ${donationsList}
+                </div>
+                <div style="text-align: center; margin-top: 30px;">
+                    <button onclick="showDonationForm()" class="btn btn-primary">تقديم تبرع جديد</button>
+                </div>
+            `;
+            
+            modal.appendChild(modalContent);
+            document.body.appendChild(modal);
+            
+            // إغلاق النافذة عند النقر خارجها
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    document.body.removeChild(modal);
+                }
+            });
+        }
+
+        // =========== وظائف الإدارة ===========
+
+        // الموافقة على تسجيل مستخدم
+        function approveRegistration(userId) {
+            const result = db.approveUser(userId);
+            if (result) {
+                showNotification('تمت الموافقة على المستخدم', 'نجاح', `تم إنشاء حساب للمستخدم. كلمة المرور: ${result.password}`);
+                loadAdminData();
+            }
+        }
+
+        // رفض تسجيل مستخدم
+        function rejectRegistration(userId) {
+            const reason = prompt("يرجى إدخال سبب الرفض:");
+            if (reason !== null) {
+                if (db.rejectUser(userId, reason)) {
+                    showNotification('تم رفض طلب التسجيل', 'نجاح');
+                    loadAdminData();
+                }
+            }
+        }
+
+        // الموافقة على تبرع
+        function approveDonation(donationId) {
+            const adminNotes = prompt("يرجى إدخال ملاحظات حول التبرع (اختياري):");
+            const result = db.approveDonation(donationId, adminNotes || "");
+            if (result) {
+                showNotification('تمت الموافقة على التبرع', 'نجاح');
+                loadAdminData();
+            }
+        }
+
+        // رفض تبرع
+        function rejectDonation(donationId) {
+            const reason = prompt("يرجى إدخال سبب الرفض:");
+            if (reason !== null) {
+                if (db.rejectDonation(donationId, reason)) {
+                    showNotification('تم رفض التبرع', 'نجاح');
+                    loadAdminData();
+                }
+            }
+        }
+
+        // عرض تفاصيل الشكوى
+        function viewComplaintDetails(complaintId) {
+            const complaints = db.getComplaints();
+            const complaint = complaints.find(c => c.id === complaintId);
+            
+            if (!complaint) return;
+            
+            const response = prompt(`شكوى من: ${complaint.userName}\n\n${complaint.details}\n\nيرجى إدخال رد الإدارة:`);
+            if (response !== null) {
+                db.updateComplaintStatus(complaintId, "قيد المعالجة", response);
+                showNotification('تم إرسال الرد على الشكوى', 'نجاح');
+                loadAdminData();
+            }
+        }
+
+        // حل الشكوى
+        function resolveComplaint(complaintId) {
+            db.updateComplaintStatus(complaintId, "تم الحل");
+            showNotification('تم تحديد الشكوى كمحلولة', 'نجاح');
+            loadAdminData();
+        }
+
+        // إعداد تأثيرات التمرير
+        function setupScrollEffects() {
+            // تحريك سلس للروابط
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href && href !== '#' && href.startsWith('#')) {
+                        e.preventDefault();
+                        
+                        const targetId = href;
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 80,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+        }
+
+        // عرض إشعار
+        function showNotification(title, type, message = "") {
+            const notificationContainer = document.getElementById('notificationContainer');
+            
+            const notificationId = Date.now();
+            const notification = document.createElement('div');
+            notification.className = `notification ${type === 'نجاح' ? 'success' : 'error'}`;
+            notification.id = `notification-${notificationId}`;
+            
+            let icon = 'info-circle';
+            if (type === 'نجاح') icon = 'check-circle';
+            if (type === 'خطأ') icon = 'exclamation-circle';
+            
+            notification.innerHTML = `
+                <div class="notification-icon">
+                    <i class="fas fa-${icon}"></i>
+                </div>
+                <div class="notification-content">
+                    <h4>${title}</h4>
+                    ${message ? `<p>${message}</p>` : ''}
+                </div>
+            `;
+            
+            notificationContainer.appendChild(notification);
+            
+            // إزالة الإشعار بعد 5 ثوانٍ
+            setTimeout(() => {
+                const notif = document.getElementById(`notification-${notificationId}`);
+                if (notif) {
+                    notif.style.opacity = '0';
+                    notif.style.transform = 'translateX(100%)';
+                    
+                    setTimeout(() => {
+                        if (notif.parentNode) {
+                            notif.parentNode.removeChild(notif);
+                        }
+                    }, 300);
+                }
+            }, 5000);
+        }
+
+        // تصدير قاعدة البيانات (للاستخدام المتقدم)
+        function exportDatabase() {
+            const data = {
+                pendingUsers: db.getPendingUsers(),
+                approvedUsers: db.getApprovedUsers(),
+                pendingDonations: db.getPendingDonations(),
+                approvedDonations: db.getApprovedDonations(),
+                complaints: db.getComplaints(),
+                exportDate: new Date().toISOString()
+            };
+            
+            const dataStr = JSON.stringify(data, null, 2);
+            const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
+            const exportFileDefaultName = `donation-platform-backup-${new Date().toISOString().split('T')[0]}.json`;
+            
+            const linkElement = document.createElement('a');
+            linkElement.setAttribute('href', dataUri);
+            linkElement.setAttribute('download', exportFileDefaultName);
+            linkElement.click();
+            
+            showNotification('تم تصدير قاعدة البيانات بنجاح', 'نجاح');
+        }
+
+        // استيراد قاعدة البيانات (للاستخدام المتقدم)
+        function importDatabase() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = '.json';
+            
+            input.onchange = function(event) {
+                const file = event.target.files[0];
+                const reader = new FileReader();
+                
+                reader.onload = function(e) {
+                    try {
+                        const data = JSON.parse(e.target.result);
+                        
+                        if (data.pendingUsers) localStorage.setItem(db.pendingUsersKey, JSON.stringify(data.pendingUsers));
+                        if (data.approvedUsers) localStorage.setItem(db.approvedUsersKey, JSON.stringify(data.approvedUsers));
+                        if (data.pendingDonations) localStorage.setItem(db.pendingDonationsKey, JSON.stringify(data.pendingDonations));
+                        if (data.approvedDonations) localStorage.setItem(db.approvedDonationsKey, JSON.stringify(data.approvedDonations));
+                        if (data.complaints) localStorage.setItem(db.complaintsKey, JSON.stringify(data.complaints));
+                        
+                        showNotification('تم استيراد قاعدة البيانات بنجاح', 'نجاح');
+                        location.reload();
+                    } catch (error) {
+                        showNotification('خطأ في ملف قاعدة البيانات', 'خطأ');
+                    }
+                };
+                
+                reader.readAsText(file);
+            };
+            
+            input.click();
+        }
+
+        // أزرار الاختصار للاستخدام المتقدم
+        window.addEventListener('keydown', function(e) {
+            // Ctrl+Shift+E لتصدير قاعدة البيانات
+            if (e.ctrlKey && e.shiftKey && e.key === 'E') {
+                e.preventDefault();
+                exportDatabase();
+            }
+            
+            // Ctrl+Shift+I لاستيراد قاعدة البيانات
+            if (e.ctrlKey && e.shiftKey && e.key === 'I') {
+                e.preventDefault();
+                importDatabase();
+            }
+            
+            // Ctrl+Shift+A للدخول كإدارة (لتسهيل الاختبار)
+            if (e.ctrlKey && e.shiftKey && e.key === 'A') {
+                e.preventDefault();
+                showPage('admin-login');
+            }
+            
+            // Ctrl+Shift+D للدخول كمتبرع (لتسهيل الاختبار)
+            if (e.ctrlKey && e.shiftKey && e.key === 'D') {
+                e.preventDefault();
+                showPage('donor-login');
+            }
+        });
+    </script>
+</body>
+</html>
